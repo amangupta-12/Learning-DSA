@@ -8,22 +8,17 @@
  * }
  */
 class Solution {
-    void findParent(TreeNode root , HashMap<TreeNode,TreeNode> map){
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(root);
-        while(!q.isEmpty()){
-            int size = q.size();
-            for(int i=0;i<size;i++){
-                TreeNode node = q.poll();
-                if(node.left != null){
-                    q.add(node.left);
-                    map.put(node.left , node);
-                }
-                if(node.right != null){
-                    q.add(node.right);
-                    map.put(node.right, node);
-                }
-            }
+    
+    void findParent(TreeNode root, HashMap<TreeNode,TreeNode> map){
+        if(root == null) return;
+
+        if(root.left != null){
+            map.put(root.left , root);
+            findParent(root.left , map);
+        }
+        if(root.right != null){
+            map.put(root.right , root);
+            findParent(root.right, map);
         }
     }
     
@@ -32,36 +27,37 @@ class Solution {
        findParent(root,map);
        Queue<TreeNode> q = new LinkedList<>();
        HashMap<Integer,Boolean> vis = new HashMap<>();
+
        q.add(target);
-       vis.put(target.val , true);
+       vis.put(target.val,true);
        int len = 0;
        while(!q.isEmpty()){
-        int size = q.size();
-        if(len == k) break;
-        len++;
-        for(int i=0;i<size;i++){
-            TreeNode node = q.poll();
-            if(node.left != null && (!vis.containsKey(node.left.val))){
-                vis.put(node.left.val,true);
-                q.add(node.left);
-            }
-            if(node.right != null && (!vis.containsKey(node.right.val))){
-                vis.put(node.right.val,true);
-                q.add(node.right);
-            }
-            if(map.containsKey(node) && (!vis.containsKey(map.get(node).val))){
-                vis.put(map.get(node).val,true);
-                q.add(map.get(node));
-            }
-        }
+        int n = q.size();
+        if(len++ == k) break;
+            while(n-- > 0){
+                TreeNode node = q.poll();
 
+                if(node.left != null && !(vis.containsKey(node.left.val))){
+                    vis.put(node.left.val,true);
+                    q.add(node.left);
+                }
+                 if(node.right != null && !(vis.containsKey(node.right.val))){
+                    vis.put(node.right.val,true);
+                    q.add(node.right);
+                }
+
+                if(map.containsKey(node) && !(vis.containsKey(map.get(node).val))){
+                    vis.put(map.get(node).val,true);
+                    q.add(map.get(node));
+                }
+            }
        }
-       List<Integer> result = new ArrayList<>();
+    List<Integer>  list = new ArrayList<>();
        while(!q.isEmpty()){
-        result.add(q.poll().val);
+        list.add(q.poll().val);
        }
-
-       return result;
-
+        return list;
     }
 }
+
+      
