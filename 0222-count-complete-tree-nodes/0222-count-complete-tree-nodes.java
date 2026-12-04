@@ -14,34 +14,27 @@
  * }
  */
 class Solution {
+    public int Left(TreeNode root){
+        if(root == null) return 0;
 
-    int lenLeft(TreeNode root){
-        if(root == null) return 0;
-       int h = 0;
-       while(root != null){
-        h++;
-        root = root.left;
-       }
-        return  h;
+        int left = 1 + Left(root.left);
+        return left;
     }
-    
-    int lenRight(TreeNode root){
+     public int Right(TreeNode root){
         if(root == null) return 0;
-       int h = 0;
-       while(root != null){
-        h++;
-        root = root.right;
-       }
-        return  h;
+
+        int right = 1 + Right(root.right);
+        return right;
     }
-    int solve(TreeNode root) {
+
+   public int solve(TreeNode root){
     if(root == null) return 0;
 
-    int left = lenLeft(root.left);
-    int right = lenRight(root.right);
+    int left = Left(root);
+    int right = Right(root);
 
-    if(left == right) {
-        return (int)Math.pow(2, left + 1) - 1;
+    if(left == right){
+        return (1 << left) - 1;
     }
 
     return 1 + solve(root.left) + solve(root.right);
