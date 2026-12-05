@@ -14,18 +14,29 @@
  * }
  */
 class Solution {
-     List<Integer> list = new ArrayList<>();
-        void inOrder(TreeNode root , List<Integer> list){
-        if(root == null) return;
-        inOrder(root.left,list);
-        list.add(root.val);
-        inOrder(root.right,list);
-
-    }
+    
     public List<Integer> inorderTraversal(TreeNode root) {
-       
-        inOrder(root,list);
-
-        return  list;
+       TreeNode curr = root;
+       ArrayList<Integer> list = new ArrayList<>();
+       while(curr != null){
+        if(curr.left != null){
+            TreeNode prev = curr.left;
+            while(prev.right != null && prev.right != curr){
+                prev = prev.right;
+            }
+            if(prev.right == null){
+                prev.right = curr;
+                curr = curr.left;
+            }else if(prev.right == curr){
+                prev.right = null;
+                list.add(curr.val);
+                curr = curr.right;
+            }
+        }else{
+            list.add(curr.val);
+            curr = curr.right;
+        }
+       }
+       return list;
     }
 }
