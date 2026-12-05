@@ -14,19 +14,30 @@
  * }
  */
  class Solution{
-     List<Integer> list = new ArrayList<>();
-        void preOrder(TreeNode root , List<Integer> list){
-
-        if(root == null) return;
-         list.add(root.val);
-        preOrder(root.left,list);
-        preOrder(root.right,list);
-
-    }
+    
     public List<Integer> preorderTraversal(TreeNode root) {
+       TreeNode curr = root;
+       ArrayList<Integer> list = new ArrayList<>();
+       while(curr != null){
        
-        preOrder(root,list);
-
-        return  list;
+        if(curr.left != null){
+            TreeNode prev = curr.left;
+            while(prev.right != null && prev.right != curr){
+                prev = prev.right;
+            }
+            if(prev.right == null){
+                 list.add(curr.val);
+                prev.right = curr;
+                curr = curr.left;
+            }else if(prev.right == curr){
+                prev.right = null;
+                curr = curr.right;
+            }
+        }else{
+             list.add(curr.val);
+            curr = curr.right;
+        }
+       }
+       return list;
     }
 }
