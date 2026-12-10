@@ -100,6 +100,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amangupta-12/Learning-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/amangupta-12/Learning-DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/amangupta-12/Learning-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/amangupta-12/Learning-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -153,6 +154,7 @@
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/amangupta-12/Learning-DSA/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/amangupta-12/Learning-DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1695-maximum-erasure-value](https://github.com/amangupta-12/Learning-DSA/tree/master/1695-maximum-erasure-value) |
+| [2295-replace-elements-in-an-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/amangupta-12/Learning-DSA/tree/master/2641-cousins-in-binary-tree-ii) |
 | [2747-count-zero-request-servers](https://github.com/amangupta-12/Learning-DSA/tree/master/2747-count-zero-request-servers) |
@@ -598,6 +600,7 @@
 | [0735-asteroid-collision](https://github.com/amangupta-12/Learning-DSA/tree/master/0735-asteroid-collision) |
 | [1094-car-pooling](https://github.com/amangupta-12/Learning-DSA/tree/master/1094-car-pooling) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amangupta-12/Learning-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2295-replace-elements-in-an-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amangupta-12/Learning-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
