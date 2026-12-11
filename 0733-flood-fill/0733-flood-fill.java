@@ -1,41 +1,34 @@
 class Solution {
-    class Pair{
-        int row;
-        int col;
-        Pair(int _row,int _col){
-            this.row =  _row;
-            this.col = _col;
-        }
-    }
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
-        int n = image.length;
-        int m =  image[0].length;
+        Queue<int[]> q = new LinkedList<>();
 
-        boolean[][] vis = new boolean[n][m];
-        Queue<Pair> q = new LinkedList<>();
-    int defaultclr = image[sr][sc]; 
-    q.add(new Pair(sr,sc));
-    image[sr][sc] = color;
-    vis[sr][sc] = true;
-             int[] drow = {-1,0,1,0};
-            int[] dcol = {0,-1,0,+1};
+        int orgColor = image[sr][sc];
 
+        if(orgColor == color) return image;
+
+        q.add(new int[]{sr,sc});
+        image[sr][sc] = color;
+
+        int[] dirx = {0,0,-1,1};
+        int[] diry = {-1,1,0,0};
         while(!q.isEmpty()){
-           int r = q.peek().row;
-           int c = q.peek().col;
-           q.remove();
-            for(int i=0;i<4;i++){
-                    int nrow = r + drow[i];
-                    int ncol = c + dcol[i];
-                    if(nrow>=0 && nrow<n && ncol>=0 && ncol<m
-                    && (!vis[nrow][ncol]) && image[nrow][ncol]==defaultclr){
-                        image[nrow][ncol] = color;
-                        q.add(new Pair(nrow,ncol));
-                        vis[nrow][ncol] = true;
-                    }
+            int n = q.size();
+
+            while(n-- >0){
+                int[] curr = q.poll();
+                
+                for(int i = 0;i<4;i++){
+                    int x = curr[0] + dirx[i];
+                    int y = curr[1] + diry[i];
+
+            if(x < 0 || y < 0 || x >= image.length || y >= image[0].length) continue;
+                 if(image[x][y] == orgColor){
+                    image[x][y] = color;
+                    q.add(new int[]{x,y});
                 }
             }
-        
-        return image;
+        }
     }
+    return image;
+}
 }
