@@ -882,4 +882,12 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/amangupta-12/Learning-DSA/tree/master/0173-binary-search-tree-iterator) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/amangupta-12/Learning-DSA/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/amangupta-12/Learning-DSA/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
