@@ -922,4 +922,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/amangupta-12/Learning-DSA/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/amangupta-12/Learning-DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
