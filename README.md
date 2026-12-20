@@ -70,6 +70,7 @@
 | [0733-flood-fill](https://github.com/amangupta-12/Learning-DSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/amangupta-12/Learning-DSA/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/amangupta-12/Learning-DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0904-fruit-into-baskets](https://github.com/amangupta-12/Learning-DSA/tree/master/0904-fruit-into-baskets) |
 | [0931-minimum-falling-path-sum](https://github.com/amangupta-12/Learning-DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0934-shortest-bridge](https://github.com/amangupta-12/Learning-DSA/tree/master/0934-shortest-bridge) |
@@ -224,6 +225,7 @@
 | [0729-my-calendar-i](https://github.com/amangupta-12/Learning-DSA/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/amangupta-12/Learning-DSA/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/amangupta-12/Learning-DSA/tree/master/0732-my-calendar-iii) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [1004-max-consecutive-ones-iii](https://github.com/amangupta-12/Learning-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1539-kth-missing-positive-number](https://github.com/amangupta-12/Learning-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1631-path-with-minimum-effort](https://github.com/amangupta-12/Learning-DSA/tree/master/1631-path-with-minimum-effort) |
@@ -319,6 +321,7 @@
 | [0695-max-area-of-island](https://github.com/amangupta-12/Learning-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/amangupta-12/Learning-DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/amangupta-12/Learning-DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/amangupta-12/Learning-DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amangupta-12/Learning-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/amangupta-12/Learning-DSA/tree/master/0802-find-eventual-safe-states) |
@@ -356,6 +359,7 @@
 | [0695-max-area-of-island](https://github.com/amangupta-12/Learning-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/amangupta-12/Learning-DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/amangupta-12/Learning-DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/amangupta-12/Learning-DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amangupta-12/Learning-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/amangupta-12/Learning-DSA/tree/master/0802-find-eventual-safe-states) |
@@ -381,6 +385,7 @@
 | [0200-number-of-islands](https://github.com/amangupta-12/Learning-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/amangupta-12/Learning-DSA/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/amangupta-12/Learning-DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/amangupta-12/Learning-DSA/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/amangupta-12/Learning-DSA/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/amangupta-12/Learning-DSA/tree/master/1254-number-of-closed-islands) |
@@ -506,6 +511,7 @@
 | [0480-sliding-window-median](https://github.com/amangupta-12/Learning-DSA/tree/master/0480-sliding-window-median) |
 | [0743-network-delay-time](https://github.com/amangupta-12/Learning-DSA/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/amangupta-12/Learning-DSA/tree/master/0767-reorganize-string) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amangupta-12/Learning-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1094-car-pooling](https://github.com/amangupta-12/Learning-DSA/tree/master/1094-car-pooling) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/amangupta-12/Learning-DSA/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -527,6 +533,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/amangupta-12/Learning-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/amangupta-12/Learning-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/amangupta-12/Learning-DSA/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [0931-minimum-falling-path-sum](https://github.com/amangupta-12/Learning-DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0934-shortest-bridge](https://github.com/amangupta-12/Learning-DSA/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/amangupta-12/Learning-DSA/tree/master/0994-rotting-oranges) |
@@ -957,6 +964,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/amangupta-12/Learning-DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/amangupta-12/Learning-DSA/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1631-path-with-minimum-effort](https://github.com/amangupta-12/Learning-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/amangupta-12/Learning-DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -971,4 +979,8 @@
 |  |
 | ------- |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/amangupta-12/Learning-DSA/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
