@@ -206,6 +206,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/amangupta-12/Learning-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/amangupta-12/Learning-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/amangupta-12/Learning-DSA/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/amangupta-12/Learning-DSA/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/amangupta-12/Learning-DSA/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/amangupta-12/Learning-DSA/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/amangupta-12/Learning-DSA/tree/master/0528-random-pick-with-weight) |
@@ -1009,4 +1010,8 @@
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/amangupta-12/Learning-DSA/tree/master/0778-swim-in-rising-water) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/amangupta-12/Learning-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
