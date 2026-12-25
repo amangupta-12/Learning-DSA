@@ -216,6 +216,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amangupta-12/Learning-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/amangupta-12/Learning-DSA/tree/master/2409-count-days-spent-together) |
 | [2939-maximum-xor-product](https://github.com/amangupta-12/Learning-DSA/tree/master/2939-maximum-xor-product) |
+| [3100-water-bottles-ii](https://github.com/amangupta-12/Learning-DSA/tree/master/3100-water-bottles-ii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/amangupta-12/Learning-DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amangupta-12/Learning-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/amangupta-12/Learning-DSA/tree/master/3870-count-commas-in-range) |
@@ -697,6 +698,7 @@
 | [1518-water-bottles](https://github.com/amangupta-12/Learning-DSA/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amangupta-12/Learning-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/amangupta-12/Learning-DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3100-water-bottles-ii](https://github.com/amangupta-12/Learning-DSA/tree/master/3100-water-bottles-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amangupta-12/Learning-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
