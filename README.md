@@ -458,6 +458,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/amangupta-12/Learning-DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/amangupta-12/Learning-DSA/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/amangupta-12/Learning-DSA/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1791-find-center-of-star-graph](https://github.com/amangupta-12/Learning-DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/amangupta-12/Learning-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/amangupta-12/Learning-DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/amangupta-12/Learning-DSA/tree/master/2368-reachable-nodes-with-restrictions) |
